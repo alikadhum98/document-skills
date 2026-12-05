@@ -144,6 +144,13 @@
         "id": "session_011WPkSskfaMdpaVJQZ6LfW9",
         "scope": "live_ear_dev",
         "status": "archived 2026-11-27, knowledge stops at web-2026-11-14f"
+      },
+      {
+        "name": "EU/DAI",
+        "id": "session_011WPkSsjTQVqc3SuJdXtxtv",
+        "scope": "لم يحدد بعد، يحدده المستخدم في أول رسالة",
+        "created": "2026-12-05",
+        "status": "active"
       }
     ]
   },
