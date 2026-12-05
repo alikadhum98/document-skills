@@ -637,6 +637,84 @@
       "text_en": "Also requests the secretariat to prepare, prior to the sixty-sixth sessions of the subsidiary bodies (June 2027), a technical paper on the practical and financial implications of the funding approaches and options set out in the draft text referred to in paragraph 2 above, including the quantitative implications of each option, to inform the consideration of whether and how fees or other funding arrangements may be appropriate;",
       "status": "verified_original",
       "note": "نص الوثيقة L مطابق من نسختها المنشورة في cop31/final_texts. اعتمادها مساء 20/11/2026 بحسب سجل الجلسة، ورقم المقرر النهائي لم يصدر بعد."
+    },
+    {
+      "id": "2-cma3-annex-p8",
+      "source": "Decision 2/CMA.3, annex",
+      "symbol": "FCCC/PA/CMA/2021/10/Add.1",
+      "location": "para 8 (a)(b)",
+      "year": 2021,
+      "topics": [
+        "Article6",
+        "6.2",
+        "corresponding_adjustments"
+      ],
+      "text_en": "Each participating Party with an NDC measured in t CO2 eq shall apply corresponding adjustments pursuant to paragraph 7 above, resulting in an emissions balance as referred to in paragraph 77(d)(ii) of the annex to decision 18/CMA.1, reported pursuant to paragraph 23 below for each year, by applying corresponding adjustments in the following manner to the anthropogenic emissions by sources and removals by sinks from the sectors and GHGs covered by its NDC: (a) Adding the quantity of ITMOs authorized and first transferred, for the calendar year in which the mitigation outcomes occurred; (b) Subtracting the quantity of ITMOs used ... within the same NDC implementation period as when they occurred.",
+      "status": "verified_original",
+      "note": "طوبق مع الوثيقة الأصلية من documents.un.org يوم 5/12/2026، بطلب فرعية EU/DAI."
+    },
+    {
+      "id": "3-cma3-annex-p26",
+      "source": "Decision 3/CMA.3, annex (RMPs of the Article 6.4 mechanism)",
+      "symbol": "FCCC/PA/CMA/2021/10/Add.1",
+      "location": "para 26 (a)-(e)",
+      "year": 2021,
+      "topics": [
+        "Article6",
+        "6.4",
+        "host_party",
+        "DNA"
+      ],
+      "text_en": "Each host Party of Article 6, paragraph 4, activities shall, prior to participating in the mechanism, ensure that: (a) It is a Party to the Paris Agreement; (b) It has prepared, has communicated and is maintaining a nationally determined contribution (NDC) in accordance with Article 4, paragraph 2; (c) It has designated a national authority for the mechanism and has communicated that designation to the secretariat; (d) It has indicated publicly to the Supervisory Body how its participation in the mechanism contributes to sustainable development, while acknowledging that the consideration of sustainable development is a national prerogative; (e) It has indicated publicly to the Supervisory Body the types of Article 6, paragraph 4, activity that it would consider approving ... and how such types of activity and any associated emission reductions would contribute to the achievement of its NDC",
+      "status": "verified_original",
+      "note": "طوبق مع الوثيقة الأصلية من documents.un.org يوم 5/12/2026، بطلب فرعية EU/DAI."
+    },
+    {
+      "id": "3-cma3-annex-p28",
+      "source": "Decision 3/CMA.3, annex",
+      "symbol": "FCCC/PA/CMA/2021/10/Add.1",
+      "location": "para 28",
+      "year": 2021,
+      "topics": [
+        "Article6",
+        "6.4",
+        "host_party"
+      ],
+      "text_en": "Each host Party shall ensure that, on a continuing basis: (a) It is maintaining an NDC in accordance with Article 4, paragraph 2; (b) Its participation in the mechanism contributes to the implementation of its NDC and its long-term low GHG emission development strategy, if it has submitted one.",
+      "status": "verified_original",
+      "note": "طوبق مع الوثيقة الأصلية من documents.un.org يوم 5/12/2026، بطلب فرعية EU/DAI."
+    },
+    {
+      "id": "3-cma3-annex-p66",
+      "source": "Decision 3/CMA.3, annex",
+      "symbol": "FCCC/PA/CMA/2021/10/Add.1",
+      "location": "para 66",
+      "year": 2021,
+      "topics": [
+        "Article6",
+        "6.4",
+        "share_of_proceeds",
+        "adaptation"
+      ],
+      "text_en": "The share of proceeds that is levied to assist developing country Parties that are particularly vulnerable to the adverse effects of climate change to meet the costs of adaptation shall be delivered to the Adaptation Fund pursuant to decisions 13/CMA.1 and 1/CMP.14.",
+      "status": "verified_original",
+      "note": "طوبق مع الوثيقة الأصلية من documents.un.org يوم 5/12/2026، بطلب فرعية EU/DAI."
+    },
+    {
+      "id": "3-cma3-annex-p67a",
+      "source": "Decision 3/CMA.3, annex",
+      "symbol": "FCCC/PA/CMA/2021/10/Add.1",
+      "location": "para 67(a)",
+      "year": 2021,
+      "topics": [
+        "Article6",
+        "6.4",
+        "share_of_proceeds",
+        "adaptation"
+      ],
+      "text_en": "The share of proceeds to assist developing country Parties that are particularly vulnerable to the adverse effects of climate change to meet the costs of adaptation shall be comprised of: (a) A levy of 5 per cent of A6.4ERs at issuance;",
+      "status": "verified_original",
+      "note": "طوبق مع الوثيقة الأصلية من documents.un.org يوم 5/12/2026، بطلب فرعية EU/DAI."
     }
   ]
 }
