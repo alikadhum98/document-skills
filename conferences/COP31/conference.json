@@ -150,7 +150,12 @@
         "id": "session_011WPkSsjTQVqc3SuJdXtxtv",
         "scope": "لم يحدد بعد، يحدده المستخدم في أول رسالة",
         "created": "2026-12-05",
-        "status": "active"
+        "status": "active",
+        "drive_folder": {
+          "name": "COP31/EU-DAI",
+          "id": "1K0etv2VNoupozRMgc3tSTg-U_i6zSjeL"
+        },
+        "note": "تعذر ربط المجلد المحلي عبر Remote Control، فاعتمد مجلد Drive. وفيه ملفان PDF عن ترتيبات التداول بموجب المادة السادسة للعراق بالإنكليزية والعربية"
       }
     ]
   },
