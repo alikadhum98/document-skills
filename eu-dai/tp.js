@@ -1,4 +1,4 @@
-const { makeDoc, title, h1, h2, body, li, save } = require("./ar_docx");
+const { makeDoc, title, h1, h2, body, li, sub, save } = require("./ar_docx");
 
 const OUT = process.argv[2] || "tp.docx";
 
@@ -53,7 +53,26 @@ const c = [
   li("أن يربط برنامج بناء القدرات بتوطين القدرة في الملاك الدائم، لأن المشروع ينتهي في نهاية 2026."),
   li("تحديد موعد التقديم الثاني وقناة تسليم الملاحظات المكتوبة."),
 
-  h1("خامسا: تنبيهات داخلية"),
+  h1("خامسا: روابط المصادر"),
+  li("المقرر 2/CMA.3 ومرفقه والمقرر 3/CMA.3 ومرفقه، FCCC/PA/CMA/2021/10/Add.1."),
+  sub("https://unfccc.int/sites/default/files/resource/cma2021_10a01E.pdf"),
+  li("مقرر آلية المادة 6.4، FCCC/PA/CMA/2026/L.4."),
+  sub("https://docs.unfccc.int/documents/10000382"),
+  li("مقرر إرشادات النهج التعاونية، FCCC/PA/CMA/2026/L.5."),
+  sub("https://docs.unfccc.int/documents/10000383"),
+  li("مقرر تمويل البنية، FCCC/PA/CMA/2026/L.6."),
+  sub("https://docs.unfccc.int/documents/10000381"),
+  li("وثيقة المساهمة المحددة وطنيا NDC 3.0."),
+  sub("https://unfccc.int/documents/497569"),
+  li("دراسة CiACA للترتيبات المؤسسية، تموز 2025."),
+  sub("https://unfccc.int/sites/default/files/resource/CiACA_Iraq_Article_6_Institutional_Setup_2025.pdf"),
+  li("إرشادات التعامل مع أسواق الكربون للدول المضيفة، 2025، السؤال 7.1."),
+  sub("https://vcmintegrity.org/wp-content/uploads/2025/06/Country-Guidance-for-Navigating-Carbon-Markets.pdf"),
+  li("الوقائع العراقية، العدد 4854 (البيان التأسيسي المعدل لـ GCCE) والعدد 4860 (نظامها الداخلي)."),
+  sub("https://moj.gov.iq/upload/pdf/620a8ca64c45ebce_4854_compressed.pdf"),
+  sub("https://moj.gov.iq/upload/pdf/9399a2cfbc503138_4860_compressed.pdf"),
+
+  h1("سادسا: تنبيهات داخلية"),
   li("لا يذكر المستوى الإداري للمركز ولا لشعبة التخفيف، ويكتفى بالوظائف واستمرارها."),
   li("لا يذكر اسم الإطار الذي تنظمه المادة 13 ولا اختصاره، ويقال التقرير المقدم كل سنتين أو تقرير الشفافية."),
   li("لا يستشهد بمشروع ميثاق أنطاليا لأنه لم يعتمد لغياب التوافق، وتذكر مقررات المادة 6 برموز وثائقها لأن أرقامها النهائية لم تصدر."),
