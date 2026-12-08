@@ -1,0 +1,36 @@
+const { title, body, makeDoc, save } = require("./en_docx");
+const OUT = process.argv[2] || "speech_en_gb.docx";
+
+const c = [
+  title("Statement by the National Center for Climate Change at the Workshop on Carbon Markets in Iraq"),
+
+  body("Ladies and gentlemen, may I begin by thanking the team of the EU Facility Supporting Policy Dialogue and Technical Assistance in Iraq, funded by the European Union, for yesterday's workshop, and for setting out both the experience of other countries and a roadmap for a carbon market in Iraq."),
+
+  body("I should like to focus on two of yesterday's presentations: the training presentation (Carbon Markets in Iraq) and the study presentation (Paris Agreement Article 6 Trading Arrangements). Each slide number I mention refers to the presentation I name alongside it. In each case I shall set out what the slide says, where we see a difficulty, and the change we would propose."),
+
+  body("Let me start with slides 12, 17, 34 and 38 of the training presentation. Taken together, they set out which bodies will run Iraq's carbon market, and they give the General Company for Carbon Economics (GCCE) three roles: holding the registry, issuing credits, and licensing verification bodies."),
+
+  body("We see three difficulties here. First, the National Center for Climate Change does not appear on this map at all, nor indeed anywhere else in the presentation, even though the Center and the Company both sit within the Ministry of Environment."),
+
+  body("Second, the presentation is not consistent with itself. Slide 66 describes the Ministry as the body that regulates and grants approval, and the Company as the body that manages transactions, while slide 73 states that the Company's mandate is to assist in evaluating registries, with no power to establish or operate one. Third, the registry cannot sensibly be separated from the national inventory."),
+
+  body("The reason is straightforward. When Iraq transfers mitigation outcomes to another country, it must apply corresponding adjustments so that they are not counted twice, and under decision 2/CMA.3 those adjustments are made to the figures of the national inventory itself, which the Center prepares and submits to the United Nations. It follows that the registry recording those transfers belongs with the body that keeps that account. Otherwise we would be left with two sets of figures that do not reconcile. Slide 17 itself calls for a single national registry and a single account, and that can only be achieved in this way. As for licensing verification bodies, the verifier's job is to confirm that a reduction is genuine. That licence should not be granted by a body that develops projects and sells their credits, any more than a seller should choose who inspects the goods on offer."),
+
+  body("Our proposal for these slides is that the National Center for Climate Change be named and given four functions: the national inventory, the national registry, the application of corresponding adjustments, and reporting to the United Nations. The Company would retain responsibility for developing and marketing projects, attracting investment and providing operational support to the registry, while the licensing of verification bodies would rest with a supervisory body that neither buys nor sells in the market. We set all of this out in our message to the project team on 7 December, together with the Center's comments on the report and a note showing how countries such as Ghana, Kenya, Peru and Indonesia organise these functions."),
+
+  body("I turn now to slides 66, 73 and 93 of the training presentation. These state that Iraq has no measurement, reporting and verification (MRV) system, that the national greenhouse gas inventory has no legal basis, and that Iraq's commitments on its nationally determined contribution and on transparency are incomplete."),
+
+  body("That is not the case. Iraq has a functioning MRV system at national level. In 2025 it submitted its first Biennial Transparency Report to the United Nations, together with its national greenhouse gas inventory, and in November 2025 it submitted its Nationally Determined Contribution, NDC 3.0, with an unconditional reduction of 5% and a conditional reduction of 17% by 2035. All of these documents were prepared by the Center and have been reviewed by the United Nations. As to the legal basis, the inventory is an obligation that Iraq took on under the Paris Agreement, to which it acceded by law, namely Law No. 31 of 2020, as the study presentation itself notes on slide 13."),
+
+  body("The difficulty with these slides, then, is that they describe something that exists as though it did not. What is genuinely missing is measurement at project level and the tracking of mitigation outcomes transferred abroad. We would propose that the slides say the system is in place at national level and needs completing at project level, and that this work should build on what is already there rather than run alongside it. The study presentation makes the same point on slide 8, where it observes that the challenge is not to start from scratch but to bring existing elements together into a single system."),
+
+  body("My third point concerns names. The training presentation refers on slides 34 and 36 to the Directorate of Climate Change, and the study presentation refers on slide 14 to the Climate Change Center. Neither name is current. The body responsible for this work today is the National Center for Climate Change at the Ministry of Environment, and we must work with the institutions as they now stand. We would ask that this name be used throughout, and that the Center be credited with its work on the inventory, the reports and the nationally determined contribution."),
+
+  body("My fourth point concerns slide 11 of the study presentation. It notes that Iraq has designated the Ministry of Environment as its national authority for the Article 6.4 mechanism, but has yet to submit the host Party participation requirements form. We have checked this against the UNFCCC page on national authorities, and it is correct. This slide calls for action rather than amendment. The Center will prepare the form, A6.4-FORM-GOV-001, for submission by the Ministry as national authority, which will complete the requirements for Iraq's participation in the mechanism."),
+
+  body("My fifth point concerns slide 94 of the training presentation, the roadmap. It proposes that the first step be a Council of Ministers resolution establishing the national carbon registry. We support that step. The slide does not, however, say where the registry will sit, and that is the key question. We propose that the resolution place the registry with the body that prepares and reports the national inventory, namely the National Center for Climate Change, with the Company supporting its operation, so that Iraq presents one registry and one account to the world."),
+
+  body("In closing, we ask that these slides be amended in the training materials and in the final report, and we will send these comments to the project team in writing after this session. Thank you."),
+];
+
+save(makeDoc(c), OUT).then(() => console.log("saved " + OUT));
