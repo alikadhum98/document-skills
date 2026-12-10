@@ -1185,6 +1185,21 @@
       "text_en": "[AR] كما باركت منح أول إجازة ترخيص وطنية لممارسة أنشطة القياس والإبلاغ والتحقق (MRV)، عادة إياها خطوة تأسيسية لبناء منظومة وطنية موثوقة وشفافة لقياس الانبعاثات وتعزيز مصداقية أسواق الكربون ونزاهتها.",
       "status": "verified_original",
       "note": "طوبق مع صفحة الوزارة يوم 10/12/2026. الخبر عن افتتاح بيت اقتصاديات الكربون في قمة الأعمال العراقية الثالثة ببغداد، وفيه توقيع عقود ومذكرات بين الشركة العامة لاقتصاديات الكربون وشركائها. ولا يذكر الخبر مانح الإجازة ولا حاملها ولا سندها. خبر رسمي لا نص قانوني."
+    },
+    {
+      "id": "es-renade-iberclear",
+      "source": "RENADE website, page (Sobre Renade), Spanish area of the EU Registry",
+      "symbol": "renade.es/esp/Sobre-Renade",
+      "location": "section (Sobre Iberclear)",
+      "year": 2026,
+      "topics": [
+        "national_precedent",
+        "registry",
+        "operator"
+      ],
+      "text_en": "[ES] ... en conformidad con el contrato formalizado entre la Sociedad de Gestión de los Sistemas de Registro, Compensación y Liquidación de Valores, S.A.U. (Iberclear) y la Oficina Española de Cambio Climático del Ministerio para la Transición Ecológica y Reto Demográfico, en calidad de Administrador Nacional responsable del área española del Registro de la Unión, Iberclear es la entidad encargada de prestar el servicio de apoyo a la gestión del Área Española del Registro de la Unión en relación con el régimen europeo del comercio de derechos de emisión y el acuerdo de París, durante el periodo 2025-2026.",
+      "status": "verified_secondary",
+      "note": "طوبق النص مع صفحة موقع السجل نفسه يوم 10/12/2026، والموقع بحقوق BME المالكة لـ Iberclear، لا موقع الوزارة ولا الجريدة الرسمية. ولم يعثر على نص العقد. والمعنى: المكتب الإسباني لتغير المناخ هو المدير الوطني المسؤول، وIberclear مقدم خدمة دعم بعقد، لا سلطة."
     }
   ]
 }
