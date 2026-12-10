@@ -1085,6 +1085,106 @@
       "text_en": "[ID] Data nasional, Sektor, Sub Sektor, dan daerah sebagaimana dimaksud pada ayat (2) menjadi rujukan nasional dan internasional dalam satu data Emisi GRK dan Ketahanan Iklim yang disinergikan dan dikoordinasikan oleh Menteri. [EN working translation] The national, sectoral, sub-sectoral and regional data [recorded in the SRN PPI] become the national and international reference in a single GHG emissions and climate resilience dataset, synergized and coordinated by the Minister.",
       "status": "verified_original",
       "note": "طوبق مع النص الرسمي على jdih.kemenkoinfra.go.id يوم 7/12/2026. النص الأصلي بالإندونيسية، والإنكليزي هنا ترجمة عمل لا رسمية، وفي ملف PDF أخطاء تعرف ضوئي صححت في الاقتباس. سابقة وطنية لا لغة تفاوضية."
+    },
+    {
+      "id": "es-rd818-2018-a10-1",
+      "source": "Spain, Real Decreto 818/2018 (BOE-A-2018-9466)",
+      "symbol": "RD 818/2018",
+      "location": "Article 10(1)",
+      "year": 2018,
+      "topics": [
+        "national_precedent",
+        "inventory"
+      ],
+      "text_en": "[ES] se establece el Sistema Español de Inventario y Proyecciones de Emisiones a la Atmósfera (SEI) de gases de efecto invernadero y contaminantes atmosféricos, bajo la autoridad de la Dirección General de Biodiversidad y Calidad Ambiental del Ministerio para la Transición Ecológica.",
+      "status": "verified_original",
+      "note": "طوبق مع النص الموحد في الجريدة الرسمية الإسبانية boe.es يوم 10/12/2026، والنص الأصلي بالإسبانية ينقل كما هو في text_en. سابقة وطنية لا لغة تفاوضية."
+    },
+    {
+      "id": "es-rd818-2018-a10-4-5",
+      "source": "Spain, Real Decreto 818/2018 (BOE-A-2018-9466)",
+      "symbol": "RD 818/2018",
+      "location": "Article 10(4) and (5)",
+      "year": 2018,
+      "topics": [
+        "national_precedent",
+        "inventory",
+        "data_obligation"
+      ],
+      "text_en": "[ES] (4) ... el SEI podrá solicitar a organismos públicos y privados la información necesaria para la estimación de las emisiones y absorciones ... Los organismos tendrán la obligación de suministrar los datos solicitados ... (5) Los Inventarios nacionales de emisiones y absorciones de gases de efecto invernadero y contaminantes atmosféricos se aprobarán por la Dirección General de Biodiversidad y Calidad Ambiental del Ministerio para la Transición Ecológica.",
+      "status": "verified_original",
+      "note": "طوبق مع النص الموحد في الجريدة الرسمية الإسبانية boe.es يوم 10/12/2026، والنص الأصلي بالإسبانية ينقل كما هو في text_en. سابقة وطنية لا لغة تفاوضية."
+    },
+    {
+      "id": "es-ley1-2005-a25-1",
+      "source": "Spain, Ley 1/2005 (BOE-A-2005-3941), consolidated",
+      "symbol": "Ley 1/2005",
+      "location": "Article 25(1)",
+      "year": 2005,
+      "topics": [
+        "national_precedent",
+        "registry"
+      ],
+      "text_en": "[ES] El Registro de la Unión Europea es el instrumento a través del cual se asegura la publicidad y permanente actualización de la titularidad y control de los derechos de emisión y de otras unidades, como aquellas asociadas a los mercados internacionales de carbono que puedan derivarse de acuerdos internacionales, en particular, de la Convención Marco de Naciones Unidas sobre Cambio Climático y su Acuerdo de París ...",
+      "status": "verified_original",
+      "note": "طوبق مع النص الموحد في الجريدة الرسمية الإسبانية boe.es يوم 10/12/2026، والنص الأصلي بالإسبانية ينقل كما هو في text_en. سابقة وطنية لا لغة تفاوضية."
+    },
+    {
+      "id": "es-ley1-2005-a25-3",
+      "source": "Spain, Ley 1/2005 (BOE-A-2005-3941), consolidated",
+      "symbol": "Ley 1/2005",
+      "location": "Article 25(3)",
+      "year": 2005,
+      "topics": [
+        "national_precedent",
+        "registry"
+      ],
+      "text_en": "[ES] El órgano competente en relación con el área española del Registro de la Unión Europea será la Oficina Española de Cambio Climático del Ministerio para la Transición Ecológica y el Reto Demográfico.",
+      "status": "verified_original",
+      "note": "طوبق مع النص الموحد في الجريدة الرسمية الإسبانية boe.es يوم 10/12/2026، والنص الأصلي بالإسبانية ينقل كما هو في text_en. سابقة وطنية لا لغة تفاوضية."
+    },
+    {
+      "id": "es-ley1-2005-a22-3",
+      "source": "Spain, Ley 1/2005 (BOE-A-2005-3941), consolidated",
+      "symbol": "Ley 1/2005",
+      "location": "Article 22(3)",
+      "year": 2005,
+      "topics": [
+        "national_precedent",
+        "verification"
+      ],
+      "text_en": "[ES] Estos informes deberán ser verificados de conformidad con lo dispuesto en la parte A del anexo IV y la normativa de la Unión Europea sobre verificación y acreditación ...",
+      "status": "verified_original",
+      "note": "طوبق مع النص الموحد في الجريدة الرسمية الإسبانية boe.es يوم 10/12/2026، والنص الأصلي بالإسبانية ينقل كما هو في text_en. سابقة وطنية لا لغة تفاوضية."
+    },
+    {
+      "id": "es-rd214-2025-a6-6",
+      "source": "Spain, Real Decreto 214/2025 (BOE-A-2025-7439)",
+      "symbol": "RD 214/2025",
+      "location": "Article 6(6)",
+      "year": 2025,
+      "topics": [
+        "national_precedent",
+        "verification"
+      ],
+      "text_en": "[ES] ... se reconocerán las verificaciones realizadas por entidades acreditadas por organismos nacionales de acreditación para verificar informes de gases de efecto invernadero (a través la ISO 14064, u otros) así como las verificaciones realizadas por entidades operacionales designadas (DOE) acreditadas en el marco de los mecanismos de flexibilidad del Protocolo de Kioto, así como en el marco del futuro mecanismo del artículo 6.4 del Acuerdo de París.",
+      "status": "verified_original",
+      "note": "طوبق مع النص الموحد في الجريدة الرسمية الإسبانية boe.es يوم 10/12/2026، والنص الأصلي بالإسبانية ينقل كما هو في text_en. سابقة وطنية لا لغة تفاوضية."
+    },
+    {
+      "id": "iq-moen-news407-2026-12-06",
+      "source": "Iraq, Ministry of Environment news item (moen.gov.iq/ar/news407)",
+      "symbol": "MoEn news 407",
+      "location": "news of 6/12/2026",
+      "year": 2026,
+      "topics": [
+        "iraq_domestic",
+        "MRV",
+        "GCCE"
+      ],
+      "text_en": "[AR] كما باركت منح أول إجازة ترخيص وطنية لممارسة أنشطة القياس والإبلاغ والتحقق (MRV)، عادة إياها خطوة تأسيسية لبناء منظومة وطنية موثوقة وشفافة لقياس الانبعاثات وتعزيز مصداقية أسواق الكربون ونزاهتها.",
+      "status": "verified_original",
+      "note": "طوبق مع صفحة الوزارة يوم 10/12/2026. الخبر عن افتتاح بيت اقتصاديات الكربون في قمة الأعمال العراقية الثالثة ببغداد، وفيه توقيع عقود ومذكرات بين الشركة العامة لاقتصاديات الكربون وشركائها. ولا يذكر الخبر مانح الإجازة ولا حاملها ولا سندها. خبر رسمي لا نص قانوني."
     }
   ]
 }
