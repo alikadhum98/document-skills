@@ -165,7 +165,13 @@
         "local_folder": "E:\\11 Desktop\\دمج تقرير علي مع اسامة",
         "note": "المجلد المحلي غير متاح عبر Remote Control عند الإنشاء، والبديل مجلد Drive يحدده المستخدم",
         "created": "2026-12-31",
-        "status": "active"
+        "status": "active",
+        "drive_folder": {
+          "name": "دمج تقرير علي مع اسامة",
+          "id": "1tQSCECSBMnbT3PK05a4Udz_Hqw6wSoh0"
+        },
+        "branch": "claude/merge-ali-osama-report-1798701104",
+        "delivered": "31/12/2026: التقرير الموحد النسخة 3 في مجلد Drive، وفيها تعديلات المستخدم اليدوية وتوصية CBAM بالصياغة أ بنص اللائحة 2026/2498. واكتملت التعديلات"
       }
     ]
   },
