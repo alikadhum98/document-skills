@@ -1293,18 +1293,18 @@
     },
     {
       "id": "eu-cbam-ir-2026-2498",
-      "source": "European Commission news, DG TAXUD, 16/11/2026, on Implementing Regulation (EU) 2026/2498",
-      "symbol": "taxation-customs.ec.europa.eu",
-      "location": "section (Compliance options and carbon credits)",
+      "source": "Commission Implementing Regulation (EU) 2026/2498 of 5 November 2026 (CBAM, carbon price paid in third countries), EUR-Lex OJ L 2026/2498",
+      "symbol": "(EU) 2026/2498",
+      "location": "Annex I, sections 3.3.4 and 3.5.4(e)(1)-(3); application from 1 January 2026",
       "year": 2026,
       "topics": [
         "CBAM",
         "Article6",
         "trade"
       ],
-      "text_en": "When international carbon credits are used, only the price paid for credits authorised and issued under Article 6 of the Paris Agreement will be taken into account. ... The use of such international carbon credits is however limited to a maximum of 10% of the reported emissions under the carbon pricing mechanism",
-      "status": "verified_secondary",
-      "note": "طوبق مع الأصل يوم 31/12/2026 عند فحص تقرير د. أسامة قصي قبل دمجه بتقرير المستخدم. من صفحة المفوضية لا من نص اللائحة في EUR-Lex. والقاعدة لا تنفع إلا من يدفع سعر كربون بموجب آلية تسعير وطنية ملزمة، والعراق بلا آلية كهذه الآن."
+      "text_en": "[3.3.4] international carbon credits pursuant to Article 6.2 and 6.4 of the Paris Agreement used to meet the compliance obligations under an emissions trading system or carbon tax may only be claimed to a maximum of 10 % of the reported and confirmed CPM emissions covered by that specific third-country carbon price mechanism ... [3.5.4(e)] where international carbon credits are used, evidence is provided that: (1) the carbon credits have been transferred as Internationally Transferred Mitigation Outcomes in accordance with Article 6.2 ... ; (2) no significant inconsistencies, as determined by Article 6 technical expert reviewers in line with UNFCCC decisions on Article 6 reviews, were identified in the technical expert review report of the most recent initial report or updated initial report for the relevant cooperative approach available on the CARP; and (3) the share of international carbon credits does not exceed 10 % ...",
+      "status": "verified_original",
+      "note": "رفع إلى verified_original يوم 31/12/2026 بعد مطابقة نص اللائحة في EUR-Lex، وكانت فرعية الدمج قد نبهت إليه. وفي البند 3.5.4(e)(2) شرط جديد: ألا يكون في تقرير المراجعة الفنية الأخير للنهج التعاوني أي عدم اتساق جسيم. فيربط هذا بين نتائج المراجعات الفنية في المادة 6.2 وقيمة الوحدة في CBAM. والقاعدة لا تنفع إلا من يدفع سعر كربون بموجب نظام تداول أو ضريبة كربون ملزمة في بلده، والعراق بلا آلية كهذه الآن."
     },
     {
       "id": "cma2026-8-para11",
