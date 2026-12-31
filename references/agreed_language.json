@@ -1305,6 +1305,34 @@
       "text_en": "When international carbon credits are used, only the price paid for credits authorised and issued under Article 6 of the Paris Agreement will be taken into account. ... The use of such international carbon credits is however limited to a maximum of 10% of the reported emissions under the carbon pricing mechanism",
       "status": "verified_secondary",
       "note": "طوبق مع الأصل يوم 31/12/2026 عند فحص تقرير د. أسامة قصي قبل دمجه بتقرير المستخدم. من صفحة المفوضية لا من نص اللائحة في EUR-Lex. والقاعدة لا تنفع إلا من يدفع سعر كربون بموجب آلية تسعير وطنية ملزمة، والعراق بلا آلية كهذه الآن."
+    },
+    {
+      "id": "cma2026-8-para11",
+      "source": "Article 6.4 Supervisory Body annual report",
+      "symbol": "FCCC/PA/CMA/2026/8",
+      "location": "para 11",
+      "year": 2026,
+      "topics": [
+        "Article6",
+        "6.4"
+      ],
+      "text_en": "The SBM also advanced work on the infrastructure of the registry for the Article 6.4 mechanism ... The delivery of the mechanism registry is expected to be completed by the end of the first quarter of 2027.",
+      "status": "verified_original",
+      "note": "طوبق مع الأصل يوم 31/12/2026، بعد أن أشارت إليه فرعية الدمج."
+    },
+    {
+      "id": "cma2026-8-para84",
+      "source": "Article 6.4 Supervisory Body annual report",
+      "symbol": "FCCC/PA/CMA/2026/8",
+      "location": "para 84",
+      "year": 2026,
+      "topics": [
+        "Article6",
+        "6.4"
+      ],
+      "text_en": "The SBM approved ... 24 transition requests (17 for project activities and 7 for PoAs). This brought the total number of approved transition requests as at 9 October 2026 to 38.",
+      "status": "verified_original",
+      "note": "طوبق مع الأصل يوم 31/12/2026، بعد أن أشارت إليه فرعية الدمج."
     }
   ]
 }
