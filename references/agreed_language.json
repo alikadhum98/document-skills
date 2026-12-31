@@ -1200,6 +1200,111 @@
       "text_en": "[ES] ... en conformidad con el contrato formalizado entre la Sociedad de Gestión de los Sistemas de Registro, Compensación y Liquidación de Valores, S.A.U. (Iberclear) y la Oficina Española de Cambio Climático del Ministerio para la Transición Ecológica y Reto Demográfico, en calidad de Administrador Nacional responsable del área española del Registro de la Unión, Iberclear es la entidad encargada de prestar el servicio de apoyo a la gestión del Área Española del Registro de la Unión en relación con el régimen europeo del comercio de derechos de emisión y el acuerdo de París, durante el periodo 2025-2026.",
       "status": "verified_secondary",
       "note": "طوبق النص مع صفحة موقع السجل نفسه يوم 10/12/2026، والموقع بحقوق BME المالكة لـ Iberclear، لا موقع الوزارة ولا الجريدة الرسمية. ولم يعثر على نص العقد. والمعنى: المكتب الإسباني لتغير المناخ هو المدير الوطني المسؤول، وIberclear مقدم خدمة دعم بعقد، لا سلطة."
+    },
+    {
+      "id": "cma2026-inf1-p40",
+      "source": "Results of the Article 6 technical expert review, report by the secretariat",
+      "symbol": "FCCC/PA/CMA/2026/INF.1",
+      "location": "para 40",
+      "year": 2026,
+      "topics": [
+        "Article6",
+        "6.2",
+        "TER",
+        "inconsistencies"
+      ],
+      "text_en": "In the 16 Article 6 TERRs published for the first two review cycles, a total of 543 inconsistencies were documented in relation to the general reporting requirements in paragraph 18(a–f) of the annex to decision 2/CMA.3 and the cooperative approach related reporting requirements in paragraph 18(g–i) of the annex to the same decision.",
+      "status": "verified_original",
+      "note": "طوبق مع الأصل يوم 31/12/2026 عند فحص تقرير د. أسامة قصي قبل دمجه بتقرير المستخدم. ومعها في الوثيقة نفسها: 115 عدم اتساق جسيما، و98 عدم اتساق مشتركا بين الأطراف."
+    },
+    {
+      "id": "sbsta2026-L6-p4c",
+      "source": "SBSTA 65 conclusions, Meeting of the Glasgow Committee on Non-market Approaches",
+      "symbol": "FCCC/SBSTA/2026/L.6",
+      "location": "para 4(c)(i)-(iii)",
+      "year": 2026,
+      "topics": [
+        "Article6",
+        "6.8",
+        "NMA_platform"
+      ],
+      "text_en": "(i) ... seven recorded on the NMA Platform as at 10 November 2026 ...; (ii) ... with 125 total nominations received as at 10 November 2026, compared with 120 as at the conclusion of GCNMA 9 and 106 as at the conclusion of GCNMA 8; (iii) ... with 35 support providers registered as at 10 November 2026 ...",
+      "status": "verified_original",
+      "note": "طوبق مع الأصل يوم 31/12/2026 عند فحص تقرير د. أسامة قصي قبل دمجه بتقرير المستخدم."
+    },
+    {
+      "id": "cma2026-a62fund-fwd-p8",
+      "source": "Co-facilitators' draft text forwarded to SBI 66 on Article 6.2 funding arrangements",
+      "symbol": "docs.unfccc.int/documents/10000374",
+      "location": "para 8",
+      "year": 2026,
+      "topics": [
+        "Article6",
+        "6.2",
+        "funding",
+        "fees"
+      ],
+      "text_en": "Also decides that the fee referred to in paragraph 7 above shall initially be set at USD [0.20][X] per internationally transferred mitigation outcome;",
+      "status": "verified_original",
+      "note": "طوبق مع الأصل يوم 31/12/2026 عند فحص تقرير د. أسامة قصي قبل دمجه بتقرير المستخدم. خيار معلق بين قوسين في المسودة المحالة إلى بون، لا مقترح أسقط."
+    },
+    {
+      "id": "cma2026-L5-p2",
+      "source": "CMA 8 draft decision proposed by the President, COP31",
+      "symbol": "FCCC/PA/CMA/2026/L.5",
+      "location": "para 2",
+      "year": 2026,
+      "topics": [
+        "Article6",
+        "6.2"
+      ],
+      "text_en": "Notes Parties' progress in implementing cooperative approaches ... as at 18 November 2026, as demonstrated by the information on 66 cooperative approaches, ... (initial reports by 26 Parties, updated initial reports by 3 Parties, annual information by 9 Parties and regular information by 3 Parties) and the information on 71 authorizations submitted by 21 Parties;",
+      "status": "verified_original",
+      "note": "طوبق مع الأصل يوم 31/12/2026 عند فحص تقرير د. أسامة قصي قبل دمجه بتقرير المستخدم."
+    },
+    {
+      "id": "cma2026-L5-p16",
+      "source": "CMA 8 draft decision proposed by the President, COP31",
+      "symbol": "FCCC/PA/CMA/2026/L.5",
+      "location": "para 16",
+      "year": 2026,
+      "topics": [
+        "Article6",
+        "6.2",
+        "registry"
+      ],
+      "text_en": "Welcomes the launch of the first version of the international registry referred to in the annex to decision 2/CMA.3 and its additional registry services referred to in decision 4/CMA.6,",
+      "status": "verified_original",
+      "note": "طوبق مع الأصل يوم 31/12/2026 عند فحص تقرير د. أسامة قصي قبل دمجه بتقرير المستخدم."
+    },
+    {
+      "id": "cma2026-L4-p4-p21",
+      "source": "CMA 8 draft decision proposed by the President, COP31",
+      "symbol": "FCCC/PA/CMA/2026/L.4",
+      "location": "paras 4 and 21",
+      "year": 2026,
+      "topics": [
+        "Article6",
+        "6.4"
+      ],
+      "text_en": "(4) ... 418 clean development mechanism projects and programmes of activities had obtained host Party approval for transition ...; (21) Welcomes with appreciation the adoption by the Supervisory Body of four mechanism methodologies and the adoption or revision of 10 methodological tools and five methodological standards in 2026;",
+      "status": "verified_original",
+      "note": "طوبق مع الأصل يوم 31/12/2026 عند فحص تقرير د. أسامة قصي قبل دمجه بتقرير المستخدم."
+    },
+    {
+      "id": "eu-cbam-ir-2026-2498",
+      "source": "European Commission news, DG TAXUD, 16/11/2026, on Implementing Regulation (EU) 2026/2498",
+      "symbol": "taxation-customs.ec.europa.eu",
+      "location": "section (Compliance options and carbon credits)",
+      "year": 2026,
+      "topics": [
+        "CBAM",
+        "Article6",
+        "trade"
+      ],
+      "text_en": "When international carbon credits are used, only the price paid for credits authorised and issued under Article 6 of the Paris Agreement will be taken into account. ... The use of such international carbon credits is however limited to a maximum of 10% of the reported emissions under the carbon pricing mechanism",
+      "status": "verified_secondary",
+      "note": "طوبق مع الأصل يوم 31/12/2026 عند فحص تقرير د. أسامة قصي قبل دمجه بتقرير المستخدم. من صفحة المفوضية لا من نص اللائحة في EUR-Lex. والقاعدة لا تنفع إلا من يدفع سعر كربون بموجب آلية تسعير وطنية ملزمة، والعراق بلا آلية كهذه الآن."
     }
   ]
 }
